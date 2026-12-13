@@ -55,6 +55,11 @@ See the [Quickstart Guide](https://kawauso.app/docs/guides/non-custodial-storefr
 
 <h1 align="center">How Payments Work</h1>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kawausosdk/kawauso/main/assets/checkout-25.png" width="840" alt="Kawauso $25 Private Checkout" />
+</p>
+
+
 <div align="center">
 
 Signed client-side with destination wallets encrypted in the URL `#fragment` (zero custody, zero accounts). Accept **174+ coins** on hosted links or **1,000+ assets across 79+ chains** via the API and SDKs, settling directly into **XMR**, **ZEC**, or **Shielded USDC**.
