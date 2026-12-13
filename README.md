@@ -10,11 +10,11 @@
 <h3 align="center">
   <a href="https://kawauso.app/docs/"><b>Docs</b></a>
   &nbsp;&#183;&nbsp;
-  <a href="https://kawauso.app/docs/getting-started/quickstart/"><b>Quickstart</b></a>
+  <a href="https://kawauso.app/docs/guides/non-custodial-storefront/"><b>Quickstart</b></a>
   &nbsp;&#183;&nbsp;
-  <a href="https://kawauso.app/docs/sdks/overview/"><b>SDKs</b></a>
+  <a href="https://kawauso.app/docs/sdk/overview/"><b>SDKs</b></a>
   &nbsp;&#183;&nbsp;
-  <a href="https://kawauso.app/docs/node-network/run-a-node/"><b>Run a Node</b></a>
+  <a href="https://kawauso.app/docs/nodes/self-hosting/"><b>Run a Node</b></a>
 </h3>
 
 <div align="center">
@@ -24,7 +24,7 @@
   [![Website](https://img.shields.io/badge/kawauso.app-0F172A?style=flat&logo=torproject&logoColor=white)](https://kawauso.app)
   [![Docs](https://img.shields.io/badge/Docs-Read%20Now-16A34A?style=flat&logo=readthedocs&logoColor=white)](https://kawauso.app/docs/)
   [![Telegram](https://img.shields.io/badge/Telegram-@kawausoapp-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/kawausoapp)
-  [![License](https://img.shields.io/badge/License-MIT%20%2F%20BSL--1.1-blue?style=flat)](https://kawauso.app/docs/architecture/open-source/)
+  [![License](https://img.shields.io/badge/License-MIT%20%2F%20BSL--1.1-blue?style=flat)](https://kawauso.app/docs/architecture/overview/)
 </div>
 
 <br>
@@ -34,11 +34,11 @@
 </div>
 
 ```bash
-pnpm add @kawauso/sdk
+pnpm add @kawausosdk/sdk
 ```
 
 ```ts
-import { Kawauso } from "@kawauso/sdk";
+import { Kawauso } from "@kawausosdk/sdk";
 
 const kawauso = new Kawauso({ merchantKey: process.env.KAWAUSO_KEY! });
 const link = await kawauso.createPaymentLink({
@@ -48,7 +48,7 @@ const link = await kawauso.createPaymentLink({
 });
 ```
 
-See the [Quickstart Guide](https://kawauso.app/docs/getting-started/quickstart/) for detailed instructions.
+See the [Quickstart Guide](https://kawauso.app/docs/guides/non-custodial-storefront/) for detailed instructions.
 
 <h1 align="center">How Payments Work</h1>
 
@@ -88,15 +88,15 @@ See the [Quickstart Guide](https://kawauso.app/docs/getting-started/quickstart/)
 
 <div align="center">
 
-**[Quickstart](https://kawauso.app/docs/getting-started/quickstart/)** – create a key and accept your first private payment in minutes.
+**[Quickstart](https://kawauso.app/docs/guides/non-custodial-storefront/)** – accept your first private payment in minutes.
 
-**[Payment Links & Checkout](https://kawauso.app/docs/payments/payment-links/)** – blind `#fragment` checkout, themes, and multi-tranche Deep Pool.
+**[SDKs & Plugins](https://kawauso.app/docs/sdk/overview/)** – TypeScript, Python, Go, Rust, PHP, and e-commerce integrations.
 
-**[SDKs & Plugins](https://kawauso.app/docs/sdks/overview/)** – TypeScript, Python, Go, Rust, PHP, and e-commerce integrations.
+**[API Reference](https://kawauso.app/docs/api/endpoints/)** – stateless REST endpoints, webhooks, and supported assets.
 
-**[API Reference](https://kawauso.app/docs/api/reference/)** – stateless REST endpoints, webhooks, and supported assets.
+**[Run a Node](https://kawauso.app/docs/nodes/self-hosting/)** – self-host a Tor-first community relay worker.
 
-**[Security & Architecture](https://kawauso.app/docs/architecture/security-model/)** – zero-custody invariants, post-quantum auth, and Tor isolation.
+**[Security & Architecture](https://kawauso.app/docs/architecture/overview/)** – zero-custody invariants, post-quantum auth, and open-source repos.
 
 </div>
 
