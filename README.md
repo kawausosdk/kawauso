@@ -117,6 +117,6 @@ Verification crates, SDKs, bots, and plugins are released under the **MIT Licens
 
 Thank you so much to all our contributors! ❤️
 
-<!-- Paste your Repobeats embed image below once generated at https://repobeats.axiom.co/ -->
+![Alt](https://repobeats.axiom.co/api/embed/6c06821c55795e4fe5946d411221c68ce708891f.svg "Repobeats analytics image")
 
 </div>
