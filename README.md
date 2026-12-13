@@ -56,8 +56,9 @@ See the [Quickstart Guide](https://kawauso.app/docs/guides/non-custodial-storefr
 
 Merchants sign stateless payment links locally with their hybrid post-quantum key. Destination wallets stay encrypted inside the URL `#fragment` (never sent to any server). Payers pay in **174+ cryptocurrencies across 79+ networks**, settling directly into **XMR**, **ZEC**, or **Shielded USDC** with zero custody and zero accounts.
 
-- **Stream (*Nagare*)** – instant non-custodial settlement optimized for speed and everyday commerce.
-- **Deep Pool (*Fuchi*)** – maximum-privacy Tor-only routing with staggered multi-tranche execution, per-checkout ephemeral stealth addresses, and zero clearnet fallback.
+**Stream (*Nagare*)** – instant private settlement with built-in amount randomization, stochastic route rotation, ephemeral destination subaddresses, and cross-chain privacy breaks at zero extra latency.
+
+**Deep Pool (*Fuchi*)** – Tor-only multi-tranche staggered execution over time with shield-first privacy pool proofs and zero clearnet fallback for large or high-sensitivity transfers.
 
 See **[Stream vs Deep Pool](https://kawauso.app/docs/architecture/stream-vs-deep-pool/)** for the full privacy breakdown.
 
