@@ -1,0 +1,24 @@
+[submodule "verify"]
+	path = verify
+	url = https://github.com/kawausosdk/kawauso-verify.git
+[submodule "node"]
+	path = node
+	url = https://github.com/kawausosdk/kawauso-node.git
+[submodule "js"]
+	path = js
+	url = https://github.com/kawausosdk/kawauso-js.git
+[submodule "python"]
+	path = python
+	url = https://github.com/kawausosdk/kawauso-python.git
+[submodule "go"]
+	path = go
+	url = https://github.com/kawausosdk/kawauso-go.git
+[submodule "rust"]
+	path = rust
+	url = https://github.com/kawausosdk/kawauso-rust.git
+[submodule "php"]
+	path = php
+	url = https://github.com/kawausosdk/kawauso-php.git
+[submodule "plugins"]
+	path = plugins
+	url = https://github.com/kawausosdk/kawauso-plugins.git
