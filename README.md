@@ -5,7 +5,7 @@
   </picture>
 </div>
 
-<h1 align="center">Kawauso</h1>
+<h1 align="center">Kawauso (カワウソ)</h1>
 
 <h3 align="center">
   <a href="https://kawauso.app/docs/"><b>Docs</b></a>
