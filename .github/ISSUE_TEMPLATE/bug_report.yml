@@ -1,0 +1,29 @@
+name: Bug Report
+description: Report a bug in Kawauso SDKs, verification crates, plugins, or relay nodes
+title: "[BUG] "
+labels: ["Help Needed"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - verify (Rust cryptography / sandbox / watcher)
+        - node (Tor community relay node)
+        - js / python / go / rust / php SDK
+        - plugins (WooCommerce / WHMCS / FOSSBilling / Paymenter)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear, concise description of the issue and steps to reproduce.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "OS, runtime/compiler version, SDK version"

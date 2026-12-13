@@ -1,0 +1,17 @@
+name: Feature / QoL Request
+description: Suggest an enhancement, SDK helper, or quality-of-life improvement
+title: "[QoL] "
+labels: ["Enhancement", "Planning"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the feature and the problem it solves.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Proposed Acceptance Criteria
+      placeholder: "- [ ] Item 1\n- [ ] Item 2"
