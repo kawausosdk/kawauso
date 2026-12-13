@@ -54,7 +54,7 @@ See the [Quickstart Guide](https://kawauso.app/docs/guides/non-custodial-storefr
 
 <div align="center">
 
-Signed client-side with destination wallets encrypted in the URL `#fragment` — zero custody, zero accounts. Accept **174+ coins** on hosted links or **1,000+ assets across 79+ chains** via the API and SDKs, settling directly into **XMR**, **ZEC**, or **Shielded USDC**.
+Signed client-side with destination wallets encrypted in the URL `#fragment` (zero custody, zero accounts). Accept **174+ coins** on hosted links or **1,000+ assets across 79+ chains** via the API and SDKs, settling directly into **XMR**, **ZEC**, or **Shielded USDC**.
 
 **Stream (*Nagare*)** – instant private settlement with zero-latency amount randomization, route rotation, and ephemeral destination subaddresses.
 
