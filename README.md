@@ -67,7 +67,7 @@ Signed client-side with destination wallets encrypted in the URL `#fragment` (ze
 <h1 align="center">Community Nodes</h1>
 
 <div align="center">
-  <img src="https://github.com/kawausosdk/kawauso/blob/main/assets/node-tui.png?raw=true" alt="Kawauso Community Node TUI" width="100%" />
+  <img src="https://github.com/kawausosdk/kawauso/blob/main/assets/node-tui-glass.png?raw=true" alt="Kawauso Community Node TUI" width="100%" />
 </div>
 
 <br>
