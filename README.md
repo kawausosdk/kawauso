@@ -54,7 +54,7 @@ See the [Quickstart Guide](https://kawauso.app/docs/guides/non-custodial-storefr
 
 <div align="center">
 
-Merchants sign stateless payment links locally with their hybrid post-quantum key. Destination wallets stay encrypted inside the URL `#fragment` (never sent to any server). Payers pay in **174+ cryptocurrencies across 79+ networks**, settling directly into **XMR**, **ZEC**, or **Shielded USDC** with zero custody and zero accounts.
+Merchants sign stateless payment links locally with their hybrid post-quantum key. Destination wallets stay encrypted inside the URL `#fragment` (never sent to any server). Hosted payment links support **174+ curated coins** out of the box, while the REST API and SDKs unlock **1,000+ assets across 79+ blockchains** (including any ERC-20 contract or Solana SPL mint), settling directly into **XMR**, **ZEC**, or **Shielded USDC** with zero custody and zero accounts.
 
 **Stream (*Nagare*)** – instant private settlement with built-in amount randomization, stochastic route rotation, ephemeral destination subaddresses, and cross-chain privacy breaks at zero extra latency.
 
