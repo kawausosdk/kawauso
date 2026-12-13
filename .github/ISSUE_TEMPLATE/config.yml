@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Kawauso Documentation
+    url: https://kawauso.app/docs/
+    about: Guides, SDK references, and architecture documentation
+  - name: GitHub Discussions
+    url: https://github.com/kawausosdk/kawauso/discussions
+    about: Ask questions, propose ideas, and discuss RFCs with the community
+  - name: Telegram Community
+    url: https://t.me/kawausoapp
+    about: Live updates and community support
