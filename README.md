@@ -48,19 +48,35 @@ const link = await kawauso.createPaymentLink({
 });
 ```
 
-See the [Quickstart Guide](https://kawauso.app/docs/guides/non-custodial-storefront/) for detailed instructions.
+See the [Quickstart Guide](https://kawauso.app/docs/guides/non-custodial-storefront/) for detailed instructions, or drop in the **[Kawauso MCP Server](https://kawauso.app/docs/integrations/mcp-and-agents/)** (`npx -y @kawausosdk/mcp`) to let Claude, Cursor, or any AI coding agent integrate Kawauso for you in one prompt.
 
 <h1 align="center">How Payments Work</h1>
 
 <div align="center">
 
-Merchants sign stateless payment links locally with their hybrid post-quantum key. Destination wallets stay encrypted inside the URL `#fragment` (never sent to any server). Hosted payment links support **174+ curated coins** out of the box, while the REST API and SDKs unlock **1,000+ assets across 79+ blockchains** (including any ERC-20 contract or Solana SPL mint), settling directly into **XMR**, **ZEC**, or **Shielded USDC** with zero custody and zero accounts.
+Signed client-side with destination wallets encrypted in the URL `#fragment` — zero custody, zero accounts. Accept **174+ coins** on hosted links or **1,000+ assets across 79+ chains** via the API and SDKs, settling directly into **XMR**, **ZEC**, or **Shielded USDC**.
 
-**Stream (*Nagare*)** – instant private settlement with built-in amount randomization, stochastic route rotation, ephemeral destination subaddresses, and cross-chain privacy breaks at zero extra latency.
+**Stream (*Nagare*)** – instant private settlement with zero-latency amount randomization, route rotation, and ephemeral destination subaddresses.
 
-**Deep Pool (*Fuchi*)** – Tor-only multi-tranche staggered execution over time with shield-first privacy pool proofs and zero clearnet fallback for large or high-sensitivity transfers.
+**Deep Pool (*Fuchi*)** – Tor-only staggered multi-tranche routing with shield-first privacy proofs and zero clearnet fallback.
 
-See **[Stream vs Deep Pool](https://kawauso.app/docs/architecture/stream-vs-deep-pool/)** for the full privacy breakdown.
+**[Stream vs Deep Pool →](https://kawauso.app/docs/architecture/stream-vs-deep-pool/)**
+
+</div>
+
+<h1 align="center">Community Nodes</h1>
+
+<div align="center">
+  <img src="https://github.com/kawausosdk/kawauso/blob/main/assets/node-tui.png?raw=true" alt="Kawauso Community Node TUI" width="100%" />
+</div>
+
+<br>
+
+<div align="center">
+
+Run a lightweight, RAM-only Tor relay node on a laptop or VPS with **zero gas float** and **zero custody**. Nodes run in a strict Landlock V5 + seccomp sandbox and automatically earn **private Monero (`XMR`)** for every blind quote, Tor relay, and ZK exit job they serve (15% of Stream fees and 17.5% of Deep Pool fees).
+
+**[Run a Node & Earn XMR →](https://kawauso.app/docs/nodes/self-hosting/)**
 
 </div>
 
