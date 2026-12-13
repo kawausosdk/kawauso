@@ -72,15 +72,15 @@ See the [Quickstart Guide](https://kawauso.app/docs/getting-started/quickstart/)
 
 <div align="center">
 
-**[verify](./verify)** – auditable post-quantum cryptography, Landlock V5 + seccomp sandbox, PQ TLS, and view-only XMR watcher (`MIT`).
+**[verify](./verify)** – post-quantum crypto, sandbox, and XMR watcher (`MIT`).
 
-**[node](./node)** – Tor-first community relay swarm node, realm-bound gossip, and pay-per-work XMR rewards (`BSL-1.1`).
+**[node](./node)** – Tor community relay swarm node (`BSL-1.1`).
 
-**[js](./js)** – official TypeScript/JavaScript SDK, Telegram bot, Discord bot, and MCP server (`MIT`).
+**[js](./js)** – TypeScript SDK, Telegram/Discord bots, and MCP server (`MIT`).
 
-**[python](./python)** · **[go](./go)** · **[rust](./rust)** · **[php](./php)** – official server SDKs with universal checkout theming (`MIT`).
+**[python](./python)** · **[go](./go)** · **[rust](./rust)** · **[php](./php)** – official server SDKs (`MIT`).
 
-**[plugins](./plugins)** – drop-in payment plugins for WooCommerce, WHMCS, FOSSBilling, and Paymenter (`MIT`).
+**[plugins](./plugins)** – WooCommerce, WHMCS, FOSSBilling, and Paymenter (`MIT`).
 
 </div>
 
