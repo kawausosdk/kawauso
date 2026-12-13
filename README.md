@@ -53,13 +53,14 @@ See the [Quickstart Guide](https://kawauso.app/docs/guides/non-custodial-storefr
 <h1 align="center">How Payments Work</h1>
 
 <div align="center">
-  <img src="https://github.com/kawausosdk/kawauso/blob/main/assets/payment-card.png?raw=true" alt="Kawauso Blind Payment Card" width="82%" />
-</div>
 
-<br>
+Merchants sign stateless payment links locally with their hybrid post-quantum key. Destination wallets stay encrypted inside the URL `#fragment` (never sent to any server). Payers pay in **174+ cryptocurrencies across 79+ networks**, settling directly into **XMR**, **ZEC**, or **Shielded USDC** with zero custody and zero accounts.
 
-<div align="center">
-  Merchants sign stateless payment links locally with their hybrid post-quantum key. Destination wallets stay encrypted inside the URL <code>#fragment</code> (never sent to any server). Payers pay in any of <strong>174+ cryptocurrencies across 79+ networks</strong>, and funds settle directly to your private <strong>XMR</strong>, <strong>ZEC</strong>, or <strong>Shielded USDC</strong> address with zero custody and zero accounts.
+- **Stream (*Nagare*)** – instant non-custodial settlement optimized for speed and everyday commerce.
+- **Deep Pool (*Fuchi*)** – maximum-privacy Tor-only routing with staggered multi-tranche execution, per-checkout ephemeral stealth addresses, and zero clearnet fallback.
+
+See **[Stream vs Deep Pool](https://kawauso.app/docs/architecture/stream-vs-deep-pool/)** for the full privacy breakdown.
+
 </div>
 
 <h1 align="center">Merchant Dashboard</h1>
