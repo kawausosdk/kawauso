@@ -21,10 +21,13 @@
   <strong>Accept any coin. Leave zero trace.</strong>
   <br><br>
 
-  [![Website](https://img.shields.io/badge/kawauso.app-0F172A?style=flat&logo=torproject&logoColor=white)](https://kawauso.app)
+  [![Mainnet](https://img.shields.io/badge/kawauso.app-Mainnet-0F172A?style=flat&logo=globe&logoColor=white)](https://kawauso.app)
+  [![Tor Mirror](https://img.shields.io/badge/Tor%20Mirror-.onion-7D4698?style=flat&logo=torproject&logoColor=white)](http://uq46u6dttfg7lkqu4ok6ksvkd2sifss6qzmkz3cndnhzkb3dujvbwnad.onion)
   [![Docs](https://img.shields.io/badge/Docs-Read%20Now-16A34A?style=flat&logo=readthedocs&logoColor=white)](https://kawauso.app/docs/)
   [![Telegram](https://img.shields.io/badge/Telegram-@kawausoapp-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/kawausoapp)
   [![License](https://img.shields.io/badge/License-MIT%20%2F%20BSL--1.1-blue?style=flat)](https://kawauso.app/docs/architecture/overview/)
+  <br>
+  <sub>Tor v3 Mirror: <code>http://uq46u6dttfg7lkqu4ok6ksvkd2sifss6qzmkz3cndnhzkb3dujvbwnad.onion</code></sub>
 </div>
 
 <br>
