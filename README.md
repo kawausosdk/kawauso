@@ -136,8 +136,6 @@ Verification crates, SDKs, bots, and plugins are released under the **MIT Licens
   <img src="https://contrib.rocks/image?repo=kawausosdk/kawauso" />
 </a>
 
-Thank you so much to all our contributors! ❤️
-
 ![Alt](https://repobeats.axiom.co/api/embed/6c06821c55795e4fe5946d411221c68ce708891f.svg "Repobeats analytics image")
 
 </div>
