@@ -90,15 +90,15 @@ Run a lightweight, RAM-only Tor relay node on a laptop or VPS with **zero gas fl
 
 <div align="center">
 
-**[verify](./verify)** – post-quantum crypto, sandbox, and XMR watcher (`MIT`).
+**[verify](https://github.com/kawausosdk/kawauso-verify)** – post-quantum crypto, sandbox, and XMR watcher (`MIT`).
 
-**[node](./node)** – Tor community relay swarm node (`BSL-1.1`).
+**[node](https://github.com/kawausosdk/kawauso-node)** – Tor community relay swarm node (`BSL-1.1`).
 
-**[js](./js)** – TypeScript SDK, Telegram/Discord bots, and MCP server (`MIT`).
+**[js](https://github.com/kawausosdk/kawauso-js)** – TypeScript SDK, Telegram/Discord bots, and MCP server (`MIT`).
 
-**[python](./python)** · **[go](./go)** · **[rust](./rust)** · **[php](./php)** – official server SDKs (`MIT`).
+**[python](https://github.com/kawausosdk/kawauso-python)** · **[go](https://github.com/kawausosdk/kawauso-go)** · **[rust](https://github.com/kawausosdk/kawauso-rust)** · **[php](https://github.com/kawausosdk/kawauso-php)** – official server SDKs (`MIT`).
 
-**[plugins](./plugins)** – WooCommerce, WHMCS, FOSSBilling, and Paymenter (`MIT`).
+**[plugins](https://github.com/kawausosdk/kawauso-plugins)** – WooCommerce, WHMCS, FOSSBilling, and Paymenter (`MIT`).
 
 </div>
 
